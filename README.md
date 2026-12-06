@@ -22,6 +22,4 @@ IT admin for 20+ years, currently at VŠVU – Academy of Fine Arts and Design i
 
 ### GitHub stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=peterfromslovakia&show_icons=true&hide_border=true&include_all_commits=true&count_private=false)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=peterfromslovakia&layout=compact&hide_border=true&langs_count=6)
+![GitHub Streak](https://streak-stats.demolab.com?user=peterfromslovakia&hide_border=true)
