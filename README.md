@@ -1,5 +1,4 @@
-## Hi, I'm Peter 👋
-
+## Hi, I'm Peter 
 IT Infrastructure & Network Administrator with over 20 years of experience in IT.
 My work focuses on **network infrastructure, monitoring systems, cybersecurity, and automation**.
 Currently working as an IT administrator at  
@@ -16,7 +15,3 @@ Networking: Ubiquiti, Zyxel, Kerio Control
 Monitoring: Zabbix, Pi-hole, Monit  
 Systems: Linux, Windows Server, macOS  
 Tools: Nmap, Git, Docker, networking & security utilities
-
-### Links
-All my links in one place:  
-https://peterfromslovakia.github.io/quickbiolinks/
