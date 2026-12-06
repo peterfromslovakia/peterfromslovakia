@@ -22,4 +22,4 @@ IT admin for 20+ years, currently at VŠVU – Academy of Fine Arts and Design i
 
 ### GitHub stats
 
-![GitHub Streak](https://streak-stats.demolab.com?user=peterfromslovakia&hide_border=true)
+![GitHub Streak](https://streak-stats.demolab.com?user=peterfromslovakia&hide_border=true&theme=dark)
